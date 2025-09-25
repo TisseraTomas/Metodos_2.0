@@ -14,7 +14,7 @@ int main (){
 }
 	
 double f(double x){
-	return pow(x, x) - 5;////
+	return (3*x)+(sin(x))-exp(x);////
 }
 double fPrima(double x, double h){
 	return (f(x+h)-f(x-h))/(2*h);////

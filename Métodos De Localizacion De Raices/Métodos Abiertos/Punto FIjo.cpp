@@ -15,12 +15,12 @@ int main()
 
 double g(double x)
 { // funcion g
-    return pow(x, 5) - 3 * pow(x, 3) - 2 * pow(x, 2) + 2;
+	return cos(sin(x))+ x;
 }
 
 double devg(double x)
 { // funcion g
-	return 5*pow(x, 4) - 9 * pow(x, 2) - 4 * x;
+	return -cos(x) * sin(sin(x)) + 1;
 }
 
 
@@ -46,7 +46,7 @@ void PuntoFijo()
         { 
 
             printf("\n\nNo cumple con el criterio de convergencia. El metodo diverge (|g'(x)|>1)");
-            break;
+            //break;
         }
         else
         {

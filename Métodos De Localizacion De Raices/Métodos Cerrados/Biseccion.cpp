@@ -13,7 +13,7 @@ int main() {
 }
 
 double funcion(double x) {
-    return pow(x,10) - 1;
+    return (-0.07*x)+0.16;
 }
 
 void biseccion() {

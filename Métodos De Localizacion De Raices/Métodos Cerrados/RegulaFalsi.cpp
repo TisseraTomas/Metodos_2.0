@@ -15,7 +15,7 @@ int main() {
 
 double funcion(double x) {
 
-    return  pow(x,10) - 1;
+    return  ((log(x)-(1-((1)/(x))))/(log(x)+((1-((1)/(x)))/(((2)/(3))))))-0.3;
 
 }
 

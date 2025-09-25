@@ -15,12 +15,12 @@ int main()
 
 double g(double x)
 { // funcion g
-	return sqrt((x + 5) / 2);
+	return (-(sin(x))+exp(x))/3;
 }
 
 double devg(double x)
 { 
-	return 1.0 / (2.0 * sqrt((x + 5) / 2.0));
+	return (g(x+0.01)-g(x-0.01))/(2*0.01);
 }
 
 

@@ -125,7 +125,7 @@ void retrostutitucion(double a[FILAS][COLUMNAS], double b[FILAS], double x[FILAS
 	}
 }
 void pivot(double a[FILAS][COLUMNAS], double b[FILAS], int filas, int i){
-	if (fabs(a[i][i]) < 0.0001) {
+	/*if (fabs(a[i][i]) < 0.0001) {
 		for (int j = i + 1; j < filas; j++) {
 			if (fabs(a[j][i]) > fabs(a[i][i])) {
 				for (int k = i; k < filas; ++k) {
@@ -139,7 +139,7 @@ void pivot(double a[FILAS][COLUMNAS], double b[FILAS], int filas, int i){
 				b[j] = swap;
 			}
 		}
-	}
+	}*/
 }
 double determinante(double a[FILAS][COLUMNAS], double b[FILAS], double x[FILAS], int filas){
 	double norma = 1;
